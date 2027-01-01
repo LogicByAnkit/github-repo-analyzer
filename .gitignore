@@ -1,0 +1,9 @@
+node_modules/
+dist/
+output.json
+Output.json
+Outout.json
+.env
+.env.*
+*.log
+*.tsbuildinfo
